@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiAppStreaming", "ApiAppStreaming\ApiAppStreaming.csproj", "{0378CC22-5452-4F78-B1B7-2EC0538FCF2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0378CC22-5452-4F78-B1B7-2EC0538FCF2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0378CC22-5452-4F78-B1B7-2EC0538FCF2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0378CC22-5452-4F78-B1B7-2EC0538FCF2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0378CC22-5452-4F78-B1B7-2EC0538FCF2B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C20F0B80-C690-47C9-B7A4-B384E7260B6D}
+	EndGlobalSection
+EndGlobal

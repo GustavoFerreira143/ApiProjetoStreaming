@@ -1,0 +1,6 @@
+@ApiAppStreaming_HostAddress = http://localhost:5187
+
+GET {{ApiAppStreaming_HostAddress}}/
+Accept: application/json
+
+###
